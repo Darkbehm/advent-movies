@@ -22,8 +22,7 @@ Edit `data/movies.json` to change the lineup. Use `Title (YYYY)` for each
 `pelicula` field so the export can provide Letterboxd with a film title and year.
 
 The calendar uses the visitor's local date. The browser saves reveals, watched
-status, and half-star ratings per year, day, and movie. Open the app at the same
-address and port to keep using progress saved by the React version.
+status, and half-star ratings per year, day, and movie.
 
 ## Letterboxd and Stremio
 

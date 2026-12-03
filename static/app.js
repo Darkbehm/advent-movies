@@ -4,6 +4,7 @@ const dialog = document.querySelector('#movie-dialog');
 const details = document.querySelector('#movie-details');
 const movieError = document.querySelector('#movie-error');
 const exportWatched = document.querySelector('[data-export-watched]');
+const storagePrefix = 'cineadviento:calendar:v1:';
 const temporaryValues = new Map();
 let calendarDate;
 
@@ -29,9 +30,9 @@ function write(key, value) {
 function progressKeys(card) {
   const movie = [calendarDate.getFullYear(), card.dataset.day, card.dataset.title].join(':');
   return {
-    poster: `cineadviento:${movie}`,
-    watched: `cineadviento:watched:${movie}`,
-    rating: `cineadviento:rating:${movie}`,
+    poster: `${storagePrefix}poster:${movie}`,
+    watched: `${storagePrefix}watched:${movie}`,
+    rating: `${storagePrefix}rating:${movie}`,
   };
 }
 
@@ -183,7 +184,7 @@ exportWatched.addEventListener('click', () => {
 });
 
 window.addEventListener('storage', (event) => {
-  if (event.key !== null && !event.key.startsWith('cineadviento:')) return;
+  if (event.key !== null && !event.key.startsWith(storagePrefix)) return;
   cards.forEach(renderCard);
   renderProgress();
 });
