@@ -42,27 +42,28 @@ a { color: var(--gold-light); }
 .calendar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.75rem, 2vw, 1.5rem); }
 .day-card {
   position: relative;
-  aspect-ratio: 3 / 4;
   isolation: isolate;
   border-radius: .85rem;
   border: 1px solid #d4af3766;
+  background: var(--pine);
   box-shadow: 0 .5rem 1.25rem #050f09aa;
   transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
 }
 .face {
   display: block;
+  position: relative;
   width: 100%;
-  height: 100%;
+  aspect-ratio: 3 / 4;
   padding: 0;
   border: 0;
-  border-radius: inherit;
+  border-radius: .85rem .85rem 0 0;
   overflow: hidden;
   background: var(--pine);
 }
+.door, .poster { position: absolute; inset: 0; }
 .door {
   display: grid;
   place-content: center;
-  height: 100%;
   background:
     linear-gradient(90deg, transparent 39%, #d4af3740 39% 61%, transparent 61%),
     linear-gradient(0deg, transparent 38%, #d4af3740 38% 62%, transparent 62%),
@@ -93,7 +94,7 @@ a { color: var(--gold-light); }
 .door strong { font-size: clamp(3.25rem, 8vw, 5.25rem); line-height: 1; }
 .door > span { font-size: .75rem; }
 .door .door-state { margin-top: .5rem; color: var(--gold-light); font-size: .72rem; letter-spacing: 0; }
-.poster { height: 100%; display: block; position: relative; }
+.poster { display: block; }
 .poster img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .poster::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, #000d); }
 .movie-title { position: absolute; inset: auto .75rem .75rem; z-index: 1; text-align: left; font-size: clamp(1.25rem, 3vw, 1.85rem); line-height: 1.1; }
@@ -114,6 +115,14 @@ a { color: var(--gold-light); }
 .pill:disabled { opacity: .6; }
 .pill[aria-pressed="true"] { border-color: var(--gold); background: var(--green); color: var(--white); }
 .card-actions .pill { padding: .35rem .5rem; font-size: .7rem; }
+.card-snack {
+  margin: 0;
+  padding: .5rem .65rem .65rem;
+  border-top: 1px solid #d4af3766;
+  font-size: .8rem;
+  line-height: 1.4;
+}
+.card-snack strong { display: block; color: var(--gold-light); font-size: .72rem; }
 .movie-error { padding: .75rem; border-radius: .5rem; background: #89142a; }
 .exports { margin: 3rem 0; padding: 1.25rem; border: 1px solid #d4af3766; border-radius: .85rem; background: var(--pine); }
 .exports > div { display: flex; flex-wrap: wrap; gap: .5rem; }
