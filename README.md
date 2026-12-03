@@ -19,6 +19,6 @@ Edit movies in `data/movies.ts`. Each entry includes its December day, title,
 description, snack, trailer URL, and poster URL.
 
 The calendar follows the visitor's local date and unlocks days during December.
-The displayed year updates automatically. Reveals are stored per year, day, and
-movie; earlier calendars do not reveal replacement movies. If browser storage is
-blocked, the calendar still works for the current session.
+The displayed year updates automatically. Reveals and watched status are saved
+in the current browser per year, day, and movie. If browser storage is blocked,
+the calendar still works for the current session.

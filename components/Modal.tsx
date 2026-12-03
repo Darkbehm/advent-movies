@@ -2,15 +2,17 @@ import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MovieData } from '../types';
 import { getYoutubeId } from '../utils/youtube';
-import { X, Calendar, Film, Utensils, Play, ExternalLink } from 'lucide-react';
+import { X, Calendar, Check, Circle, Utensils, Play, ExternalLink } from 'lucide-react';
 
 interface ModalProps {
   movie: MovieData | null;
   onClose: () => void;
   onHide?: () => void;
+  isWatched: boolean;
+  onToggleWatched: (movie: MovieData) => void;
 }
 
-const Modal: React.FC<ModalProps> = ({ movie, onClose, onHide }) => {
+const Modal: React.FC<ModalProps> = ({ movie, onClose, onHide, isWatched, onToggleWatched }) => {
   const videoId = movie ? getYoutubeId(movie.trailer) : null;
   // Origin is required to prevent Error 153 on some YouTube embeds
   const origin = typeof window !== 'undefined' ? window.location.origin : '';
@@ -38,6 +40,8 @@ const Modal: React.FC<ModalProps> = ({ movie, onClose, onHide }) => {
           >
             {/* Close Button - Sticky on Mobile */}
             <button
+              type="button"
+              aria-label="Cerrar detalles"
               onClick={onClose}
               className="absolute top-4 right-4 z-10 p-2 bg-black/50 hover:bg-red-600 text-white rounded-full transition-colors backdrop-blur-md border border-white/10"
             >
@@ -118,6 +122,15 @@ const Modal: React.FC<ModalProps> = ({ movie, onClose, onHide }) => {
               <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-white to-slate-400 mb-4 leading-tight font-christmas tracking-wide drop-shadow-sm">
                 {movie.pelicula}
               </h2>
+
+              <button
+                type="button"
+                onClick={() => onToggleWatched(movie)}
+                className={`mb-4 inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-yellow-300 ${isWatched ? 'border-emerald-400/50 bg-emerald-950 text-emerald-100 hover:bg-emerald-900' : 'border-slate-500 bg-slate-700 text-slate-100 hover:bg-slate-600'}`}
+              >
+                {isWatched ? <Check size={16} aria-hidden="true" /> : <Circle size={16} aria-hidden="true" />}
+                {isWatched ? 'Marcar como no vista' : 'Marcar como vista'}
+              </button>
 
               <div className="prose prose-invert prose-sm mb-6 flex-grow">
                 <p className="text-slate-300 leading-relaxed">
