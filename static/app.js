@@ -67,7 +67,7 @@ function renderCard(card) {
 
   const watched = isWatched(card);
   const watchButton = card.querySelector('[data-watch]');
-  watchButton.textContent = watched ? 'Vista' : 'Por ver';
+  watchButton.textContent = watched ? '✓ Vista' : 'Marcar como vista';
   watchButton.setAttribute('aria-pressed', String(watched));
 }
 
