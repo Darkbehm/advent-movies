@@ -7,7 +7,7 @@
     {{else}}
     <img src="{{.Poster}}" alt="Póster de {{.Title}}">
     {{end}}
-    <a href="{{.Trailer}}" target="_blank" rel="noopener noreferrer">Ver tráiler en YouTube</a>
+    {{with .Trailer}}<a href="{{.}}" target="_blank" rel="noopener noreferrer">Ver tráiler{{if $.TrailerID}} en YouTube{{end}}</a>{{end}}
   </div>
   <section class="movie-info">
     <p class="eyebrow">Día {{.Day}} · Diciembre</p>

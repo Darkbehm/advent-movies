@@ -2,187 +2,187 @@
   "calendario_adviento_peliculas": [
     {
       "dia": 1,
-      "pelicula": "The Polar Express (2004)",
-      "descripcion": "Un niño escéptico toma un viaje mágico en tren hacia el Polo Norte en Nochebuena para descubrir que la campana todavía suena para aquellos que realmente creen.",
-      "snacks": "Alitas de pollo",
-      "trailer": "https://www.youtube.com/watch?v=TQhRqtt-Fpo",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/eOoCzH0MqeGr2taUZO4SwG416PF.jpg"
-    },
-    {
-      "dia": 2,
-      "pelicula": "Elf (2003)",
-      "descripcion": "Un humano criado por elfos viaja a la Ciudad de Nueva York para encontrar a su verdadero padre y enseña a la ciudad cínica el verdadero espíritu de la Navidad.",
-      "snacks": "Pollito asado",
-      "trailer": "https://www.youtube.com/watch?v=gW9wRNqQ_P8",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/oOleziEempUPu96jkGs0Pj6tKxj.jpg"
-    },
-    {
-      "dia": 3,
-      "pelicula": "Home Alone (1990)",
-      "descripcion": "Un niño de 8 años es accidentalmente dejado atrás cuando su familia vuela a París y debe defender su casa de dos ladrones torpes.",
-      "snacks": "Chocobananos",
-      "trailer": "https://www.youtube.com/watch?v=jEDaVHmw7r4",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg"
-    },
-    {
-      "dia": 4,
-      "pelicula": "How the Grinch Stole Christmas (2000)",
-      "descripcion": "Una criatura verde que busca venganza planea arruinar la Navidad para los ciudadanos de Villaquién, pero una pequeña niña derrite su corazón helado.",
-      "snacks": "Atol de elote caliente",
-      "trailer": "https://www.youtube.com/watch?v=N--qg76NjcY",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/1WZbbPApEivA421gCOluuzMMKCk.jpg"
-    },
-    {
-      "dia": 5,
-      "pelicula": "The Santa Clause (1994)",
-      "descripcion": "Cuando un hombre accidentalmente asusta a Santa y lo hace caer de su techo, se encuentra transformándose mágicamente en el nuevo Santa Claus en contra de su voluntad.",
-      "snacks": "Torrejas en miel",
-      "trailer": "https://www.youtube.com/watch?v=_i0oPMU4m9U",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
-    },
-    {
-      "dia": 6,
-      "pelicula": "A Charlie Brown Christmas (1965)",
-      "descripcion": "Charlie Brown intenta encontrar el significado más profundo de la Navidad en medio del comercialismo al dirigir una obra navideña con un pequeño árbol triste.",
-      "snacks": "Plátanos maduros fritos con crema",
-      "trailer": "https://www.youtube.com/watch?v=MtZt6jvgZmE",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/vtaufTzJBMJAeziQA1eP4BLU24C.jpg"
-    },
-    {
-      "dia": 7,
-      "pelicula": "Love Actually (2003)",
-      "descripcion": "Nueve historias entrelazadas exploran las complejidades del amor durante la temporada navideña en Londres, desde el primer ministro que se enamora de su asistente hasta un viudo que ayuda a su hijastro con su primer amor.",
-      "snacks": "Tamalitos de elote con mantequilla",
-      "trailer": "https://www.youtube.com/watch?v=fAbBMRwJgkE",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/1ODdWLpyOnIVl0l67GrdaFDlJGf.jpg"
-    },
-    {
-      "dia": 8,
-      "pelicula": "National Lampoon's Christmas Vacation (1989)",
-      "descripcion": "Clark Griswold quiere la Navidad familiar perfecta, pero todo sale mal, desde las luces hasta la llegada sorpresa del Primo Eddie.",
-      "snacks": "Nacatamales",
-      "trailer": "https://www.youtube.com/watch?v=NvZcMx-69Ns",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
-    },
-    {
-      "dia": 9,
-      "pelicula": "Frosty the Snowman (1969)",
-      "descripcion": "Un sombrero mágico da vida a un muñeco de nieve, y los niños deben ayudarlo a llegar al Polo Norte antes de que se derrita.",
-      "snacks": "Macheteadas con café hondureño",
-      "trailer": "https://www.youtube.com/watch?v=yeLHCFXBO28",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/gw7ie4W3iW8nefnZ4kuw8dgYNM2.jpg"
-    },
-    {
-      "dia": 10,
-      "pelicula": "Rudolph the Red-Nosed Reindeer (1964)",
-      "descripcion": "Un reno con una nariz brillante se une a un elfo que quiere ser dentista para encontrar la Isla de los Juguetes Inadaptados.",
-      "snacks": "Tamalitos de elote con mantequilla",
-      "trailer": "https://www.youtube.com/watch?v=v_Px-Hj9Fhc",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
-    },
-    {
-      "dia": 11,
-      "pelicula": "The Nightmare Before Christmas (1993)",
-      "descripcion": "El Rey del Pueblo de Halloween secuestra a Santa Claus porque quiere hacerse cargo de la Navidad, pero entiende mal la festividad por completo.",
-      "snacks": "Quesadillas de maíz hondureñas",
-      "trailer": "https://www.youtube.com/watch?v=wr6N_hZyBCk",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg"
-    },
-    {
-      "dia": 12,
-      "pelicula": "A Christmas Story (1983)",
-      "descripcion": "En la década de 1940, un niño intenta convencer a sus padres, su maestra y a Santa de que una escopeta de aire Red Ryder BB es el regalo de Navidad definitivo.",
-      "snacks": "Yuca con chicharrón y curtido",
-      "trailer": "https://www.youtube.com/watch?v=N49OElBS41k",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/34nSHYqmb7222tiqiuKqKJmZiQa.jpg"
-    },
-    {
-      "dia": 13,
-      "pelicula": "Home Alone 2: Lost in New York (1992)",
-      "descripcion": "Kevin aborda el avión equivocado y termina solo en NYC, donde se hospeda en un hotel elegante y batalla nuevamente contra los bandidos.",
-      "snacks": "Rompopo hondureño",
-      "trailer": "https://www.youtube.com/watch?v=5h9VDUNtoto",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
-    },
-    {
-      "dia": 14,
-      "pelicula": "The Muppet Christmas Carol (1992)",
-      "descripcion": "Los Muppets vuelven a contar la historia clásica de Charles Dickens con Kermit como Bob Cratchit y Michael Caine como un Scrooge serio.",
-      "snacks": "Pupusas de frijol con queso",
-      "trailer": "https://www.youtube.com/watch?v=WlRpGj7LWS4",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/ssrV29QSVVJuemBHho0Qx7pFYak.jpg"
-    },
-    {
-      "dia": 15,
-      "pelicula": "Pastorela (2011)",
-      "descripcion": "Una comedia negra mexicana donde un oficial de policía lucha una guerra absurda contra un nuevo sacerdote para recuperar su papel del Diablo en la pastorela del barrio.",
-      "snacks": "Atol de elote caliente",
-      "trailer": "https://www.youtube.com/watch?v=1vw8jzKGKMw",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/6vxeFTRMW1tgrfComdgJD7fQTUC.jpg"
-    },
-    {
-      "dia": 16,
-      "pelicula": "The Christmas Chronicles (2018)",
-      "descripcion": "Los hermanos Kate y Teddy causan un accidente que destroza el trineo de Santa en Nochebuena, así que deben trabajar toda la noche para salvar la Navidad con la ayuda de Santa Claus interpretado por Kurt Russell.",
-      "snacks": "Enchiladas catrachas",
-      "trailer": "https://www.youtube.com/watch?v=0aF57RSO7Aw",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
-    },
-    {
-      "dia": 17,
-      "pelicula": "Grumpy Christmas (2021)",
-      "descripcion": "Un patriarca gruñón viaja a una casa de playa para Navidad e intenta imponer sus puntos de vista tradicionales a su familia extendida liberal.",
-      "snacks": "Tustacas con café",
-      "trailer": "https://www.youtube.com/watch?v=1yqPIxdlHpY",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/eCLuwrumpumraYW7eg7fNRr0F5P.jpg"
-    },
-    {
-      "dia": 18,
-      "pelicula": "White Christmas (1954)",
-      "descripcion": "Los cantantes Bob Wallace y Phil Davis se unen a un acto de hermanas para presentar un espectáculo navideño en Vermont y salvar un albergue en quiebra.",
-      "snacks": "Tamalitos de elote con mantequilla",
-      "trailer": "https://www.youtube.com/watch?v=w9sqMaqiMAE",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/A5kBQsHKbIptxJyELEpHQJROCRj.jpg"
-    },
-    {
-      "dia": 19,
-      "pelicula": "Klaus (2019)",
-      "descripcion": "Un cartero egoísta y un fabricador de juguetes recluso forman una amistad improbable que inicia la leyenda de Santa Claus en un pueblo congelado.",
-      "snacks": "Catrachas de frijol con queso",
-      "trailer": "https://www.youtube.com/watch?v=taE3TtkVp-g",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/q125RHUDgR4gjwh1QkfYuJLYkL.jpg"
-    },
-    {
-      "dia": 20,
-      "pelicula": "Scrooged (1988)",
-      "descripcion": "Un ejecutivo de televisión cínico es visitado por tres fantasmas en Nochebuena en esta versión moderna y cómica de A Christmas Carol.",
-      "snacks": "Atol de elote caliente",
-      "trailer": "https://www.youtube.com/watch?v=LbJVnf6p6r8",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/uO0znfB2ZzTXA1IS7jkrjNbpkYK.jpg"
-    },
-    {
-      "dia": 21,
-      "pelicula": "Santa Claus (1959)",
-      "descripcion": "Un clásico de culto mexicano surrealista donde Santa vive en un castillo espacial con Merlín el Mago y lucha contra un diablo llamado Pitch.",
-      "snacks": "Pastelitos de carne hondureños",
-      "trailer": "https://www.youtube.com/watch?v=kJJQqYxgx5k",
-      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/4wI91ojyHnUaNJzYlaFRuhqkRCh.jpg"
-    },
-    {
-      "dia": 22,
       "pelicula": "Jingle All the Way (1996)",
       "descripcion": "Un padre adicto al trabajo interpretado por Arnold Schwarzenegger promete conseguirle a su hijo el juguete más popular de la temporada en Nochebuena, pero todos los negocios están agotados. Debe competir contra otros padres desesperados por el muñeco Turbo Man.",
-      "snacks": "Elotes locos hondureños",
+      "snacks": "Alitas de pollo",
       "trailer": "https://www.youtube.com/watch?v=2TQ-pOvI6Xo",
       "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/lHLOUt0ZIQLC5asHdIQBoTUvaEp.jpg"
     },
     {
-      "dia": 23,
+      "dia": 2,
+      "pelicula": "Una loca Navidad catracha (2014)",
+      "descripcion": "Filiberto y Quiro, dos hermanos que han vivido separados, se reencuentran en Tegucigalpa para celebrar una Navidad bien catracha.",
+      "snacks": "Pollito asado",
+      "trailer": "https://www.dailymotion.com/video/x9ielr2",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjY2ZDNkOGUtZDk3NS00NzY5LTk1NDQtNWU4ZWE3N2IyMmU4XkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 3,
+      "pelicula": "El barrendero (1982)",
+      "descripcion": "Don Napo recorre las calles con su escoba hasta que el robo de una pintura lo mete en un lío mucho mayor que su ruta de limpieza.",
+      "snacks": "Chocobananos",
+      "trailer": "",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZWRmYTdkYTktNmE4ZC00ZDEwLTg0NWYtY2ZmMjQwYTNmYjY3XkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 4,
+      "pelicula": "Joyeux Noël (2005)",
+      "descripcion": "En la Nochebuena de 1914, soldados franceses, escoceses y alemanes salen de sus trincheras para compartir una tregua en pleno frente.",
+      "snacks": "Atol de elote caliente",
+      "trailer": "https://www.youtube.com/watch?v=KRrr-CDXijs",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMWNhNDIxY2EtY2Q2ZC00ZTI5LTk1ZGUtNjE4YmY3ZDY5NDZlXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 5,
+      "pelicula": "Black Christmas (1974)",
+      "descripcion": "Durante las vacaciones de Navidad, unas estudiantes reciben llamadas inquietantes mientras un desconocido se esconde en su residencia.",
+      "snacks": "Torrejas en miel",
+      "trailer": "https://www.youtube.com/watch?v=TbzMWFXkOaY",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMGUyNmY5MGQtN2FjNC00MmY0LTk5NWMtYzZiMGYzNGMxYWEyXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 6,
+      "pelicula": "Santa Claus (1959)",
+      "descripcion": "Un clásico de culto mexicano surrealista donde Santa vive en un castillo espacial con Merlín el Mago y lucha contra un diablo llamado Pitch.",
+      "snacks": "Plátanos maduros fritos con crema",
+      "trailer": "https://www.youtube.com/watch?v=kJJQqYxgx5k",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/4wI91ojyHnUaNJzYlaFRuhqkRCh.jpg"
+    },
+    {
+      "dia": 7,
+      "pelicula": "The Christmas Chronicles (2018)",
+      "descripcion": "Los hermanos Kate y Teddy causan un accidente que destroza el trineo de Santa en Nochebuena, así que deben trabajar toda la noche para salvar la Navidad con la ayuda de Santa Claus interpretado por Kurt Russell.",
+      "snacks": "Tamalitos de elote con mantequilla",
+      "trailer": "https://www.youtube.com/watch?v=0aF57RSO7Aw",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+    },
+    {
+      "dia": 8,
+      "pelicula": "Remember the Night (1940)",
+      "descripcion": "Un fiscal acompaña a casa a una mujer acusada de robo. El viaje navideño los acerca justo cuando el juicio amenaza con separarlos.",
+      "snacks": "Nacatamales",
+      "trailer": "https://www.youtube.com/watch?v=LKcLcT9dOFk",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzE1MjU1MDgtNzU2NC00YThiLTlmNmItNzA5NjAwNThkMWJkXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 9,
+      "pelicula": "La noche mágica (2021)",
+      "descripcion": "Un ladrón entra en una casa en Nochebuena. La hija de la familia lo confunde con Papá Noel y le entrega su lista de deseos.",
+      "snacks": "Macheteadas con café hondureño",
+      "trailer": "https://www.youtube.com/watch?v=tDUXHP64JDE",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYjgwNzk4MWItOWNhOC00MjliLWEzM2MtZWU4NGY4OTIzYjkyXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 10,
+      "pelicula": "Scrooged (1988)",
+      "descripcion": "Un ejecutivo de televisión cínico es visitado por tres fantasmas en Nochebuena en esta versión moderna y cómica de A Christmas Carol.",
+      "snacks": "Tamalitos de elote con mantequilla",
+      "trailer": "https://www.youtube.com/watch?v=LbJVnf6p6r8",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/uO0znfB2ZzTXA1IS7jkrjNbpkYK.jpg"
+    },
+    {
+      "dia": 11,
       "pelicula": "Die Hard (1988)",
       "descripcion": "El policía de Nueva York John McClane lucha contra un grupo de terroristas que han tomado el edificio Nakatomi Plaza durante una fiesta de Navidad donde se encuentra su esposa. Una película de acción clásica ambientada en Nochebuena.",
-      "snacks": "Torrejas en miel",
+      "snacks": "Quesadillas de maíz hondureñas",
       "trailer": "https://www.youtube.com/watch?v=jaJuwKCmJbY",
       "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/aJCpHDC6RoGz7d1Fzayl019xnxX.jpg"
+    },
+    {
+      "dia": 12,
+      "pelicula": "31 Minutos: Calurosa Navidad (2025)",
+      "descripcion": "En medio del calor de Titirilquén, Tulio Triviño y el equipo de 31 Minutos se preparan para una Navidad que se sale del guion.",
+      "snacks": "Yuca con chicharrón y curtido",
+      "trailer": "https://www.youtube.com/watch?v=dgh68nZf9uM",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjM1NGYyMWQtYmZjMy00NzljLWI3YWMtMmQwYTIyMWYwN2M1XkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 13,
+      "pelicula": "Miracle on 34th Street (1947)",
+      "descripcion": "Un Santa Claus de una tienda de Nueva York insiste en que es el verdadero. Su afirmación termina ante un juez y pone a prueba la fe de una niña.",
+      "snacks": "Rompopo hondureño",
+      "trailer": "https://www.youtube.com/watch?v=kUwyGo6PQzY",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZThmOTU4MzktNzg4Yy00NGRhLThlZjQtYjA1MjY2Zjg0N2RiXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 14,
+      "pelicula": "La vendedora de rosas (1998)",
+      "descripcion": "Mónica vende rosas en las calles de Medellín. En vísperas de Navidad, busca compañía entre sus amigas mientras intenta sobrevivir una noche más.",
+      "snacks": "Pupusas de frijol con queso",
+      "trailer": "https://www.youtube.com/watch?v=OKXFWW01Bhs",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTUzOTM3NTc5MV5BMl5BanBnXkFtZTcwNzA1ODEwMg@@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 15,
+      "pelicula": "El vagabundo (1953)",
+      "descripcion": "Tin Tan interpreta a un vagabundo que apenas tiene para comer. Cuando ve a un niño hambriento, comparte con él lo poco que tiene.",
+      "snacks": "Atol de elote caliente",
+      "trailer": "",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTc4NjA3MzMwOV5BMl5BanBnXkFtZTcwMDM2ODc4Mw@@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 16,
+      "pelicula": "Pastorela (2011)",
+      "descripcion": "Una comedia negra mexicana donde un oficial de policía lucha una guerra absurda contra un nuevo sacerdote para recuperar su papel del Diablo en la pastorela del barrio.",
+      "snacks": "Enchiladas catrachas",
+      "trailer": "https://www.youtube.com/watch?v=1vw8jzKGKMw",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/6vxeFTRMW1tgrfComdgJD7fQTUC.jpg"
+    },
+    {
+      "dia": 17,
+      "pelicula": "Love Actually (2003)",
+      "descripcion": "Nueve historias entrelazadas exploran las complejidades del amor durante la temporada navideña en Londres, desde el primer ministro que se enamora de su asistente hasta un viudo que ayuda a su hijastro con su primer amor.",
+      "snacks": "Tustacas con café",
+      "trailer": "https://www.youtube.com/watch?v=fAbBMRwJgkE",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/1ODdWLpyOnIVl0l67GrdaFDlJGf.jpg"
+    },
+    {
+      "dia": 18,
+      "pelicula": "A Christmas Story (1983)",
+      "descripcion": "En la década de 1940, un niño intenta convencer a sus padres, su maestra y a Santa de que una escopeta de aire Red Ryder BB es el regalo de Navidad definitivo.",
+      "snacks": "Tamalitos de elote con mantequilla",
+      "trailer": "https://www.youtube.com/watch?v=N49OElBS41k",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/34nSHYqmb7222tiqiuKqKJmZiQa.jpg"
+    },
+    {
+      "dia": 19,
+      "pelicula": "Tokyo Godfathers (2003)",
+      "descripcion": "En Nochebuena, tres personas sin hogar encuentran a un bebé entre la basura y cruzan Tokio siguiendo las pistas que podrían llevarlas hasta su familia.",
+      "snacks": "Catrachas de frijol con queso",
+      "trailer": "https://www.youtube.com/watch?v=abN9w3C46Aw",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmEzNDcwYzQtMzM0Zi00YWYxLTkzOWEtY2Y0ZTJiNDVjM2NkXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 20,
+      "pelicula": "The Muppet Christmas Carol (1992)",
+      "descripcion": "Los Muppets vuelven a contar la historia clásica de Charles Dickens con Kermit como Bob Cratchit y Michael Caine como un Scrooge serio.",
+      "snacks": "Atol de elote caliente",
+      "trailer": "https://www.youtube.com/watch?v=WlRpGj7LWS4",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/ssrV29QSVVJuemBHho0Qx7pFYak.jpg"
+    },
+    {
+      "dia": 21,
+      "pelicula": "The Family Man (2000)",
+      "descripcion": "Un ejecutivo de Wall Street despierta en Navidad junto a la mujer que dejó años atrás y descubre cómo habría sido la vida que pudo elegir.",
+      "snacks": "Pastelitos de carne hondureños",
+      "trailer": "https://www.youtube.com/watch?v=Hzw-p2PfBeU",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2I4ODE3YzQtMzZhMy00YjhlLWE1MmMtYTA0MjkxNTJmMTZlXkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 22,
+      "pelicula": "The Holdovers (2023)",
+      "descripcion": "Un profesor, un alumno y una cocinera pasan las vacaciones de Navidad en un internado de Nueva Inglaterra. A solas en el colegio, empiezan a conocerse.",
+      "snacks": "Elotes locos hondureños",
+      "trailer": "https://www.youtube.com/watch?v=AhKLpJmHhIg",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOWY3MjUzZTctOTI5ZC00MDA5LTk4ZTMtZWJjNjRmMzE4ZmI2XkEyXkFqcGc@._V1_QL85_UX360_.jpg"
+    },
+    {
+      "dia": 23,
+      "pelicula": "Klaus (2019)",
+      "descripcion": "Un cartero egoísta y un fabricador de juguetes recluso forman una amistad improbable que inicia la leyenda de Santa Claus en un pueblo congelado.",
+      "snacks": "Torrejas en miel",
+      "trailer": "https://www.youtube.com/watch?v=taE3TtkVp-g",
+      "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/q125RHUDgR4gjwh1QkfYuJLYkL.jpg"
     },
     {
       "dia": 24,
