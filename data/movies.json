@@ -1,6 +1,4 @@
-import { AdventCalendarData } from '../types';
-
-export const movieData: AdventCalendarData = {
+{
   "calendario_adviento_peliculas": [
     {
       "dia": 1,
@@ -195,4 +193,4 @@ export const movieData: AdventCalendarData = {
       "posterUrl": "https://media.themoviedb.org/t/p/w300_and_h450_face/mV3VcmMJN6Zwahj42dy9WwPUyRI.jpg"
     }
   ]
-};
+}

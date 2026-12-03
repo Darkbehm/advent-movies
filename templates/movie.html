@@ -1,0 +1,40 @@
+<div class="movie" data-details-day="{{.Day}}">
+  <div class="trailer">
+    {{if .TrailerID}}
+    <iframe src="https://www.youtube.com/embed/{{.TrailerID}}?autoplay=1&amp;rel=0"
+      title="Tráiler de {{.Title}}" allow="autoplay; encrypted-media; picture-in-picture"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    {{else}}
+    <img src="{{.Poster}}" alt="Póster de {{.Title}}">
+    {{end}}
+    <a href="{{.Trailer}}" target="_blank" rel="noopener noreferrer">Ver tráiler en YouTube</a>
+  </div>
+  <section class="movie-info">
+    <p class="eyebrow">Día {{.Day}} · Diciembre</p>
+    <h2 id="movie-title">{{.Title}}</h2>
+    <div class="progress">
+      <button type="button" class="pill" data-watch>Marcar como vista</button>
+      <label data-rating-field hidden>
+        Calificación
+        <select data-rating>
+          <option value="">Sin calificación</option>
+          <option value="0.5">½</option>
+          <option value="1">1</option>
+          <option value="1.5">1½</option>
+          <option value="2">2</option>
+          <option value="2.5">2½</option>
+          <option value="3">3</option>
+          <option value="3.5">3½</option>
+          <option value="4">4</option>
+          <option value="4.5">4½</option>
+          <option value="5">5</option>
+        </select>
+      </label>
+    </div>
+    <p>{{.Description}}</p>
+    <div class="snack">
+      <strong>Snack del día</strong>
+      <p>{{.Snack}}</p>
+    </div>
+  </section>
+</div>

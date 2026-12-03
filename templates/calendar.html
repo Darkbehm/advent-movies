@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>CineAdviento · Calendario de películas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&amp;family=Poppins:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/htmx.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header>
+    <p class="eyebrow">Calendario de Adviento <span data-calendar-year></span></p>
+    <h1>Películas para ver</h1>
+    <p>Descubre una película y un snack para cada día mientras contamos los días para Navidad.</p>
+  </header>
+  <main>
+    <p id="movie-error" class="movie-error" role="status" hidden>No se pudieron cargar los detalles. Intenta de nuevo.</p>
+    <section class="calendar" aria-label="Calendario de Adviento">
+      {{range .}}
+      <article class="day-card" data-day="{{.Day}}" data-title="{{.Title}}" data-film="{{.Film}}" data-release-year="{{.ReleaseYear}}">
+        <button class="face" type="button" data-open disabled aria-label="Día {{.Day}}, cerrado"
+          hx-get="/movies/{{.Day}}" hx-target="#movie-details" hx-sync="#movie-details:replace">
+          <span class="door" data-door>
+            <strong>{{.Day}}</strong>
+            <span>Diciembre</span>
+            <span class="door-state" data-door-state>Cerrado</span>
+          </span>
+          <span class="poster" data-poster-face hidden>
+            <img data-src="{{.Poster}}" alt="" loading="lazy">
+            <span class="movie-title">{{.Title}}</span>
+          </span>
+        </button>
+        <div class="card-actions" data-card-actions hidden>
+          <button type="button" class="pill" aria-label="Vista: {{.Title}}" data-watch aria-pressed="false">Por ver</button>
+          <button type="button" class="pill" aria-label="Ocultar {{.Title}}" data-hide>Ocultar</button>
+        </div>
+      </article>
+      {{end}}
+    </section>
+    <section class="exports" aria-labelledby="exports-title">
+      <h2 id="exports-title">Letterboxd</h2>
+      <div>
+        <a class="pill" href="/letterboxd/list.csv">Descargar lista CSV</a>
+        <button class="pill" type="button" data-export-watched disabled>Descargar vistas y calificaciones</button>
+      </div>
+      <p>La lista incluye todo el calendario. El otro archivo incluye las películas que marcaste como vistas en este navegador.</p>
+      <a href="https://letterboxd.com/about/importing-data/" target="_blank" rel="noopener noreferrer">Cómo importar a Letterboxd</a>
+    </section>
+  </main>
+  <footer>
+    <p>Hecho con amor para disfrutar las fiestas.</p>
+    <p>© <span data-calendar-year></span> darkbehm</p>
+  </footer>
+  <dialog id="movie-dialog" aria-labelledby="movie-title">
+    <form method="dialog" class="close-form">
+      <button class="pill" type="submit" aria-label="Cerrar detalles" autofocus>×</button>
+    </form>
+    <div id="movie-details"></div>
+  </dialog>
+</body>
+</html>
