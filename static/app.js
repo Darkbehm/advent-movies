@@ -111,8 +111,32 @@ document.addEventListener('htmx:beforeRequest', (event) => {
     return;
   }
   movieError.hidden = true;
-  write(progressKeys(card).poster, 'poster');
-  renderCard(card);
+  if (card.classList.contains('opening')) {
+    event.preventDefault();
+    return;
+  }
+  if (read(progressKeys(card).poster) !== 'poster') {
+    event.preventDefault();
+    write(progressKeys(card).poster, 'poster');
+    const door = card.querySelector('[data-door]');
+    const poster = card.querySelector('[data-poster-face]');
+    poster.querySelector('img').src = poster.querySelector('img').dataset.src;
+    poster.hidden = false;
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      renderCard(card);
+      return;
+    }
+
+    card.classList.add('opening');
+    const finish = () => {
+      if (!card.classList.contains('opening')) return;
+      card.classList.remove('opening');
+      renderCard(card);
+    };
+    door.addEventListener('animationend', finish, { once: true });
+    window.setTimeout(finish, 800);
+  }
 });
 
 document.addEventListener('htmx:afterSwap', (event) => {
