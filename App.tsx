@@ -6,40 +6,14 @@ import Modal from './components/Modal';
 import Snowfall from './components/Snowfall';
 import { Clapperboard } from 'lucide-react';
 
-const LOCAL_KEY = 'cardStates';
-
 const App: React.FC = () => {
   const [selectedMovie, setSelectedMovie] = useState<MovieData | null>(null);
-  // cardStates: { [dia: number]: 'door' | 'poster' }
-  const [cardStates, setCardStates] = useState<{ [key: number]: 'door' | 'poster' }>({});
-
-  // Load card states from localStorage
+  const [today, setToday] = useState(() => new Date());
   useEffect(() => {
-    const stored = localStorage.getItem(LOCAL_KEY);
-    if (stored) {
-      setCardStates(JSON.parse(stored));
-    }
+    const timer = window.setInterval(() => setToday(new Date()), 30_000);
+    return () => window.clearInterval(timer);
   }, []);
-
-  // Save card states to localStorage
-  useEffect(() => {
-    localStorage.setItem(LOCAL_KEY, JSON.stringify(cardStates));
-  }, [cardStates]);
-
-  // Toggle card state (door <-> poster)
-  const handleToggle = (movie: MovieData) => {
-    setCardStates((prev) => {
-      const current = prev[movie.dia] || 'door';
-      const next = current === 'door' ? 'poster' : 'door';
-      return { ...prev, [movie.dia]: next };
-    });
-    // If showing poster, open modal
-    if ((cardStates[movie.dia] || 'door') === 'door') {
-      setSelectedMovie(movie);
-    } else {
-      setSelectedMovie(null);
-    }
-  };
+  const year = today.getFullYear();
 
   return (
     <div className="min-h-screen bg-slate-900 text-slate-100 relative selection:bg-red-500 selection:text-white">
@@ -49,7 +23,7 @@ const App: React.FC = () => {
       <header className="relative z-10 pt-16 pb-12 text-center px-4">
         <div className="inline-flex items-center justify-center mb-4 p-3 bg-red-900/30 rounded-full border border-red-500/30 backdrop-blur-sm">
           <Clapperboard className="text-red-500 mr-2" size={24} />
-          <span className="text-red-200 uppercase tracking-widest text-sm font-semibold">Calendario de Adviento 2024</span>
+          <span className="text-red-200 uppercase tracking-widest text-sm font-semibold">Calendario de Adviento {year}</span>
         </div>
         <h1 className="font-christmas text-5xl md:text-7xl lg:text-8xl text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-yellow-400 to-yellow-200 drop-shadow-[0_4px_10px_rgba(234,179,8,0.3)] mb-4">
           Peliculas para ver
@@ -64,15 +38,15 @@ const App: React.FC = () => {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 md:gap-6 lg:gap-8">
           {movieData.calendario_adviento_peliculas.map((movie) => {
             // Only lock cards for future days
-            const today = new Date();
             const currentMonth = today.getMonth(); // 0-indexed, 11 is December
             const currentDay = today.getDate();
             // Only allow click if day <= current day and month is December
             const isLocked = !(currentMonth === 11 && movie.dia <= currentDay);
             return (
               <DayCard
-                key={movie.dia}
+                key={`${year}-${movie.dia}`}
                 movie={movie}
+                year={year}
                 isLocked={isLocked}
                 setSelectedMovie={setSelectedMovie}
               />
@@ -84,7 +58,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="relative z-10 bg-slate-950 py-8 text-center text-slate-600 text-sm">
         <p>Hecho con amor para disfrutar las fiestas.</p>
-        <p className="mt-2 text-xs opacity-50">© 2024 darkbehm</p>
+        <p className="mt-2 text-xs opacity-50">© {year} darkbehm</p>
       </footer>
 
       {/* Modal */}

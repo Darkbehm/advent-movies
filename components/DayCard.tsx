@@ -1,58 +1,53 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { MovieData } from "../types";
-import { Gift, Eye, Lock, Unlock } from "lucide-react";
+import { Eye, Lock, Unlock } from "lucide-react";
 
 interface DayCardProps {
   movie: MovieData;
+  year: number;
   isLocked?: boolean;
   setSelectedMovie?: (movie: MovieData | null) => void;
 }
 
-const LOCAL_KEY = "cardStates";
+
 
 const DayCard: React.FC<DayCardProps> = ({
   movie,
+  year,
   isLocked = false,
   setSelectedMovie,
 }) => {
+  const storageKey = `cineadviento:${year}:${movie.dia}:${movie.pelicula}`;
   const [showPoster, setShowPoster] = useState(() => {
-    const stored = localStorage.getItem(LOCAL_KEY);
-    console.log("Stored card states:", stored);
-    if (stored) {
-      const states = JSON.parse(stored);
-      console.log(states[movie.dia]);
-      return states[movie.dia] === "poster";
+    try {
+      return localStorage.getItem(storageKey) === 'poster';
+    } catch {
+      return false;
     }
-    return false;
   });
 
-  // Save state to localStorage
   useEffect(() => {
-    const stored = localStorage.getItem(LOCAL_KEY);
-    const states = stored ? JSON.parse(stored) : {};
-    states[ movie.dia ] = showPoster ? "poster" : "door";
-    localStorage.setItem(LOCAL_KEY, JSON.stringify(states));
-  }, [ showPoster, movie.dia ]);
+    try {
+      localStorage.setItem(storageKey, showPoster ? 'poster' : 'door');
+    } catch {
+      // The calendar remains usable when browser storage is unavailable.
+    }
+  }, [showPoster, storageKey]);
 
   // Toggle poster/door (Eye button)
   const handleTogglePoster = (e: React.MouseEvent) => {
     e.stopPropagation();
-    setShowPoster((prev) => {
-      // If hiding poster, also close modal
-      if (!prev && setSelectedMovie) setSelectedMovie(null);
-      return !prev;
-    });
+    setShowPoster((prev) => !prev);
+    setSelectedMovie?.(null);
   };
 
-  // Show modal only if poster is shown
   const handleCardClick = () => {
-    if (!showPoster && setSelectedMovie) {
-      setSelectedMovie(movie);
-      setShowPoster(true);
-    };
-    if (showPoster && setSelectedMovie) setSelectedMovie(movie);
+    if (isLocked) return;
+    setSelectedMovie?.(movie);
+    setShowPoster(true);
   };
+
 
   return (
     <motion.div

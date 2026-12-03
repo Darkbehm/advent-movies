@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# CineAdviento
 
-# Run and deploy your AI Studio app
+A Spanish-language Christmas movie calendar with 24 movies and Honduran snacks.
 
-This contains everything you need to run your app locally.
+## Development
 
-View your app in AI Studio: https://ai.studio/apps/drive/1RJtgosTIbnRC0nT2uJaj0R6EM98sc9iD
+Use Node.js 24 and pnpm 12 (`npm install -g pnpm@12.26.0`).
 
-## Run Locally
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm test
+pnpm build
+```
 
-**Prerequisites:**  Node.js
+Deploy the generated `dist/` directory to a static host. No API key is needed.
 
+Edit movies in `data/movies.ts`. Each entry includes its December day, title,
+description, snack, trailer URL, and poster URL.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The calendar follows the visitor's local date and unlocks days during December.
+The displayed year updates automatically. Reveals are stored per year, day, and
+movie; earlier calendars do not reveal replacement movies. If browser storage is
+blocked, the calendar still works for the current session.
