@@ -160,6 +160,9 @@ func main() {
 		log.Fatal(err)
 	}
 	addr := os.Getenv("ADDR")
+	if port := os.Getenv("PORT"); port != "" {
+		addr = ":" + port
+	}
 	if addr == "" {
 		addr = ":3000"
 	}
