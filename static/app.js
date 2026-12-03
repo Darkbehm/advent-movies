@@ -195,12 +195,14 @@ refreshCalendar();
 
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const snow = document.querySelector('.snow');
-  for (let i = 0; i < 32; i++) {
+  for (let i = 0; i < 48; i++) {
     const flake = document.createElement('span');
     flake.style.setProperty('--left', `${Math.random() * 100}%`);
     flake.style.setProperty('--size', `${2 + Math.random() * 5}px`);
     flake.style.setProperty('--duration', `${9 + Math.random() * 10}s`);
-    flake.style.setProperty('--delay', `${-Math.random() * 20}s`);
+    flake.style.setProperty('--delay', `${-Math.random() * 14}s`);
+    flake.style.setProperty('--drift', `${(Math.random() - 0.5) * 130}px`);
+    flake.style.setProperty('--opacity', `${0.32 + Math.random() * 0.51}`);
     snow.append(flake);
   }
 }
